@@ -1,0 +1,33 @@
+.login-navbar {
+    height: 65px;
+    background: linear-gradient(90deg, #0b1d3a, #123b6d) !important;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.45);
+}
+
+/* Brand */
+.login-navbar .navbar-brand {
+    color: #0d54a5 !important;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* Links */
+.login-navbar .nav-link {
+    color: #0e1e3d !important;
+    margin-right: 14px;
+}
+
+.login-navbar .nav-link:hover {
+    color: #38bdf8 !important;
+}
+
+/* Button */
+.login-navbar .btn-outline-light:hover {
+    background: #38bdf8;
+    color: #0b1d3a;
+}
+
+/* Mobile */
+.navbar-toggler {
+    border: none;
+}

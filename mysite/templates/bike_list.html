@@ -1,0 +1,20 @@
+{% load static %}
+<div class="container">
+    <div class="row">
+        {% for bike in bikes %}
+        <div class="col-md-4">
+            <div class="card">
+                <img src="{% static bike.image %}" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>{{ bike.name }}</h5>
+                    <p>₹{{ bike.price }}/day</p>
+
+                    <a href="{% url 'bike_detail' bike.slug %}" class="btn btn-success">
+                        View Bike
+                    </a>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>

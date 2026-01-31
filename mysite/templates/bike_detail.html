@@ -1,0 +1,19 @@
+{% load static %}
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-6">
+        <img src="{% static bike.image %}" alt="{{ bike.name }}" width="300">
+
+
+        </div>
+
+        <div class="col-md-6">
+            <h2>{{ bike.name }}</h2>
+            <p>{{ bike.description }}</p>
+            <h4>Engine: {{ bike.cc }}</h4>
+            <h3>₹{{ bike.price }}/day</h3>
+
+            <a href="/registration" class="btn btn-warning">Book Now</a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,12 @@
+h1{
+    color: yellow;
+}
+.login-navbar {
+    height: 60px;
+    background: #0a4e8a;
+    box-shadow: 0 2px 10px rgba(0,0,0,.2);
+}
+
+body {
+    padding-top: 60px; /* prevents overlap */
+}

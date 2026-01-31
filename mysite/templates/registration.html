@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Background Image Style (ONLY CHANGE) -->
+    <style>
+       body {
+    min-height: 100vh;
+    background: url("/media/images/hunter.jpeg")
+                no-repeat center center / cover;
+}
+
+        /* Optional: makes card stand out on image */
+        .card {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 12px;
+        }
+    </style>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+
+{% include 'header.html' %}
+
+<div class="container">
+    <div class="row justify-content-center align-items-center" style="min-height: 80vh;">
+        <div class="col-md-4">
+
+            <div class="card shadow p-4">
+                <h3 class="text-center mb-4">Registration Form</h3>
+
+                <form action="saveform" method="post">
+                    {% csrf_token %}
+
+                    <div class="mb-3">
+                        <input type="text" name="name" class="form-control"
+                               placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="number" name="contact" class="form-control"
+                               placeholder="Enter your contact" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="email" name="email" class="form-control"
+                               placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="password" name="password" class="form-control"
+                               placeholder="Enter your password" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-success w-100">
+                        Submit
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
